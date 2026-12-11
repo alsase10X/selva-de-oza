@@ -6,10 +6,12 @@ Propuesta de web nueva para el Camping Selva de Oza. Aún no es la web oficial: 
 
 | Archivo | Qué es |
 | --- | --- |
-| [maqueta-v2.html](maqueta-v2.html) | Maqueta de varias páginas (navegación por `#hash`, solo español) con 25 recuadros de fotos pendientes. Es la versión de trabajo actual. |
+| [maqueta-v3.html](maqueta-v3.html) | La misma maqueta de varias páginas con la paleta y tipografía propuestas (abeto, caliza, rojo Oza; Bitter + Source Sans 3). Propuesta, pendiente de aprobar. |
+| [tokens-diseno.html](tokens-diseno.html) | Hoja que compara lado a lado la paleta y tipografía de la v2 con la propuesta: vista móvil, colores con contraste y componentes. |
+| [maqueta-v2.html](maqueta-v2.html) | Maqueta de varias páginas (navegación por `#hash`, solo español) con 25 recuadros de fotos pendientes. Paleta anterior (verde bosque, naranja, Archivo). |
 | [prototipo.html](prototipo.html) | Primer prototipo de una sola página, en español, inglés y francés, con portada que cambia según la temporada. |
 
-Los dos son un único HTML autocontenido, con las fotos incrustadas, así que se abren con doble clic sin servidor. Para editarlos, cambia el HTML directamente.
+Todos son un único HTML autocontenido, con las fotos incrustadas, así que se abren con doble clic sin servidor. Para editarlos, cambia el HTML directamente.
 
 ## Posicionamiento
 

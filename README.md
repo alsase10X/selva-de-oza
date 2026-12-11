@@ -15,7 +15,7 @@ La idea de fondo: la falta de cobertura no es un defecto, es el centro de la exp
 | Carpeta | Qué hay |
 | --- | --- |
 | [docs/](docs/) | [Análisis de la web actual](docs/analisis-web.md) con [capturas](docs/capturas/), y [tokens de diseño propuestos](docs/tokens-diseno.md). |
-| [web/](web/) | [Visión y estructura de la web nueva](web/README.md), la [maqueta v2](web/maqueta-v2.html) y el [prototipo de una página](web/prototipo.html). |
+| [web/](web/) | [Visión y estructura de la web nueva](web/README.md), la [maqueta v2](web/maqueta-v2.html), la [maqueta v3 con los tokens propuestos](web/maqueta-v3.html), la [hoja de tokens](web/tokens-diseno.html) y el [prototipo de una página](web/prototipo.html). |
 | [ideas/](ideas/) | [Plan de ideas digitales](ideas/README.md) con una carpeta por iniciativa: conectividad, check-in, guía offline, audioguías, gincana, retiros, guía de la Selva, SEO y GEO, gestión interna, redes sociales y casos comparables de otros campings. |
 
 ## Estado
@@ -24,7 +24,7 @@ La idea de fondo: la falta de cobertura no es un defecto, es el centro de la exp
 | --- | --- |
 | Análisis de la web actual | Hecho (diciembre de 2026). |
 | Maqueta v2 | En curso; faltan fotos (ver la página "Fotos pendientes" de la maqueta). |
-| Tokens de diseño | Propuesta, sin aprobar. |
+| Tokens de diseño | Propuesta, sin aprobar; aplicada en la maqueta v3 para comparar. |
 | Plan de ideas digitales | Borrador para hablar con el dueño. |
 | Propuesta comercial al dueño | Pendiente. |
 
