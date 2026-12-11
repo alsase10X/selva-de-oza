@@ -16,7 +16,7 @@ La idea de fondo: la falta de cobertura no es un defecto, es el centro de la exp
 | --- | --- |
 | [docs/](docs/) | [Análisis de la web actual](docs/analisis-web.md) con [capturas](docs/capturas/), y [tokens de diseño propuestos](docs/tokens-diseno.md). |
 | [web/](web/) | [Visión y estructura de la web nueva](web/README.md), la [maqueta v2](web/maqueta-v2.html) y el [prototipo de una página](web/prototipo.html). |
-| [ideas/](ideas/) | [Plan de ideas digitales](ideas/README.md) con una carpeta por iniciativa: conectividad, check-in, guía offline, audioguías, gincana, retiros, guía de la Selva, SEO y GEO. |
+| [ideas/](ideas/) | [Plan de ideas digitales](ideas/README.md) con una carpeta por iniciativa: conectividad, check-in, guía offline, audioguías, gincana, retiros, guía de la Selva, SEO y GEO, gestión interna y redes sociales. |
 
 ## Estado
 
