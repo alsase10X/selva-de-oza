@@ -49,6 +49,8 @@ Cada iniciativa tiene su carpeta con el detalle, las preguntas para el dueño y 
 - [Retiros fuera de temporada alta](retiros/)
 - [Web de la Selva de Oza](guia-de-la-selva/)
 - [SEO, GEO y fichas](seo-geo/)
+- [Gestión interna: programa de gestión, canales y medición](gestion-interna/)
+- [Redes sociales](redes-sociales/)
 
 ## Ideas adicionales
 
@@ -62,11 +64,29 @@ Estas surgen de las mismas restricciones y se apoyan en lo anterior.
 - **Cielo nocturno.** Si una medición confirma que el cielo es oscuro, sería un vector más, y el PRUG ya limita la iluminación exterior fija. Antes de anunciarlo hay que medirlo. Prioridad baja.
 - **Kit de prensa y creadores.** Fotos, datos y una historia corta para periodistas y creadores de contenido de montaña. Prioridad media.
 
+## Huecos del ecosistema
+
+Al revisar el plan de principio a fin faltan sobre todo dos cosas: la gestión interna que sostiene todo lo demás y vender cuando el camping está cerrado. Por orden de prioridad:
+
+1. **Programa de gestión (PMS) para camping.** Un solo sistema con plano de parcelas, ocupación, reservas, cobros, facturas y registro de viajeros. Sin él, la web, el check-in y Booking acaban en overbooking o en doble trabajo. Además, la facturación tendrá que cumplir Verifactu. El Real Decreto-ley 15/2025 fijaba 2027, y Hacienda anunció en octubre de 2026 un nuevo aplazamiento a octubre de 2028, todavía sin publicar en el BOE ([Holded](https://www.holded.com/es/blog/aplazamiento-verifactu)). Conviene elegir ya un programa que lo cumpla. Prioridad alta.
+2. **Gestor de canales.** Si venden por Booking u otros portales de camping, la disponibilidad tiene que sincronizarse sola con la web. Suele ir incluido en el PMS. Prioridad alta si usan portales.
+3. **Bonos regalo y venta en invierno.** Mientras está cerrado, el camping puede vender "una noche en la Selva", la cena o la audioguía como regalo de Navidad. Es ingreso anticipado y se vende sin abrir. Prioridad alta y coste bajo, si el motor de reservas lo permite.
+4. **Grupos y escuelas.** Paquetes educativos para colegios e institutos en junio y septiembre, con la audioguía de megalitos y la gincana como material didáctico. Llena semanas flojas. Si se trata de campamentos juveniles, el PRUG exige autorización anual. Prioridad media.
+5. **Colaboraciones con el valle.** Ofrecer en la web, con reserva, a guías de montaña, queserías, el centro BTT o las visitas culturales que ya mencionan, a cambio de una comisión o de que les recomienden. Da más motivos para venir y apoyos locales. Prioridad media.
+6. **Seguridad sin cobertura.** Añadir a la guía y a la bienvenida un protocolo de emergencias: el teléfono satelital del camping, y el aviso de que los iPhone desde el 14 y los Pixel desde el 9 (salvo el 9a) pueden enviar SOS al 112 por satélite en España, aunque bajo árboles puede tardar minutos ([wwwhatsnew, 10/2026](https://wwwhatsnew.com/2026/10/21/sos-satelite-movil-espana-como-funciona/)). Prioridad media, coste casi nulo.
+7. **Medición.** Analítica en la web con consentimiento de cookies, origen de cada reserva, y un informe sencillo de ocupación por temporada. Sin datos no se sabe qué idea funciona. Prioridad media.
+8. **Comunidad y contenido de clientes.** Como no hay cobertura, la gente publica al volver: pedir fotos en el email de después, con un hashtag y permiso de uso, y un "punto de foto" señalado en el camping. Alimenta redes y web sin coste. Prioridad media.
+9. **Webcam de la Selva.** Si hay conexión en la casa, una cámara en el edificio con la imagen del tiempo y la nieve atrae visitas constantes a la web. Hay que consultarlo con el parque. Prioridad baja.
+10. **Sostenibilidad visible.** Contar en la web lo que ya hacen (energía limitada, residuos, producto local) y preguntar al parque por sellos de turismo sostenible. No he podido confirmar si este parque tiene la Carta Europea de Turismo Sostenible. Prioridad baja.
+11. **Accesibilidad y privacidad.** La ley europea de accesibilidad excluye a las empresas de servicios con menos de 10 empleados y menos de 2 millones de facturación ([Tu Europa](https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/accessibility/index_es.htm)), así que probablemente no les obliga, pero la web nueva debería ser accesible igualmente. La privacidad sí obliga: aviso legal y consentimientos correctos para usar emails en marketing. Prioridad media, va con la web.
+
+Los puntos 1, 2, 7 y 11 están desarrollados en [gestión interna](gestion-interna/), y el contenido de clientes también en [redes sociales](redes-sociales/).
+
 ## Hoja de ruta y preguntas para el dueño
 
 Propongo tres fases para que el dueño vea resultados antes de la temporada 2027 sin comprometer todo de golpe.
 
-1. **Antes de abrir (enero a mayo de 2027).** Web nueva con motor de reservas, check-in online conectado a SES.HOSPEDAJES, email de bienvenida, ficha de Google y auditoría SEO/GEO. Confirmar la conexión de la casa.
+1. **Antes de abrir (enero a mayo de 2027).** Programa de gestión (PMS), web nueva con motor de reservas y bonos regalo, check-in online conectado a SES.HOSPEDAJES, email de bienvenida, ficha de Google y auditoría SEO/GEO. Confirmar la conexión de la casa.
 2. **Primera temporada (verano de 2027).** Guía offline, audioguía de la Corona de los Muertos, gincana (en papel y digital) y guía de la Selva en la web.
 3. **Fuera de temporada (otoño de 2027 en adelante).** Retiros y grupos, resto de audioguías, wifi local sin internet y contenido continuo.
 
