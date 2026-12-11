@@ -51,6 +51,7 @@ Cada iniciativa tiene su carpeta con el detalle, las preguntas para el dueño y 
 - [SEO, GEO y fichas](seo-geo/)
 - [Gestión interna: programa de gestión, canales y medición](gestion-interna/)
 - [Redes sociales](redes-sociales/)
+- [Casos comparables e ideas nuevas](casos-comparables/): nueve casos reales (parques de EE. UU., Noruega, refugios de Aragón y Suiza, Huttopia...) y siete ideas que el plan aún no tenía.
 
 ## Ideas adicionales
 
