@@ -6,6 +6,7 @@ Propuesta de web nueva para el Camping Selva de Oza. Aún no es la web oficial: 
 
 | Archivo | Qué es |
 | --- | --- |
+| [maqueta-v4.html](maqueta-v4.html) | Maqueta v4 (propuesta): misma paleta, tipografía y páginas que la v2, con la portada depurada según las [webs de referencia](../docs/referentes.md). |
 | [maqueta-v2.html](maqueta-v2.html) | Maqueta de varias páginas (navegación por `#hash`, solo español) con 25 recuadros de fotos pendientes. Es la versión de trabajo actual. |
 | [prototipo.html](prototipo.html) | Primer prototipo de una sola página, en español, inglés y francés, con portada que cambia según la temporada. |
 
@@ -24,6 +25,15 @@ Vectores diferenciales propuestos (pendientes de confirmar):
 - Cultura del valle de Hecho (cheso).
 
 Criterio de Alberto: visión global y equilibrada, sin sobrecargar la web con cada hallazgo.
+
+## Cambios de la maqueta v4 (propuesta)
+
+- Portada a pantalla completa con una sola frase de lugar ("Tu campo base en la Selva de Oza") y una barra de fechas que lleva al formulario de solicitud ya relleno.
+- Botón "Reservar" fijo en la cabecera (en móvil, en la barra inferior).
+- Alojamientos en tres tarjetas grandes con foto y precio "desde".
+- "Por qué venir" se reduce a una frase y una foto aérea; "Cada estación, otra Oza" con el mismo encuadre en cada temporada, que enlaza a "Qué hacer" filtrado.
+- "Antes de venir" pasa a una franja discreta.
+- Los recuadros de la Corona de los Muertos y del ibón de Acherito se mueven a "Qué hacer". El resto de páginas no cambia.
 
 ## Estructura de páginas (maqueta v2)
 
